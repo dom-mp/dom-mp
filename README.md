@@ -22,7 +22,7 @@ Python, TypeScript, JavaScript, Terraform, AWS (Lambda, API Gateway, SQS, S3, RD
 ## 📫 How to Reach Me
 
 - [LinkedIn](https://www.linkedin.com/in/dom-mp/)
-- [Email](dmpcreates@gmail.com)
+- [Email](mailto:dmpcreates@gmail.com)
 
 ## ⚡ Fun Fact
 
